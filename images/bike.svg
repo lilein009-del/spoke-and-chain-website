@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t"><title id="t">Line drawing of a bicycle</title>
+<g fill="none" stroke="#12384f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="110" cy="190" r="72"/><circle cx="370" cy="190" r="72"/>
+<path d="M110 190 L195 90 L310 90 L370 190 M195 90 L235 190 L110 190 M235 190 L310 90 M300 70 L330 62 M185 74 L215 74 M235 190 L250 215"/>
+</g><g fill="#f0c419" stroke="#12384f" stroke-width="6"><circle cx="110" cy="190" r="9"/><circle cx="370" cy="190" r="9"/><circle cx="235" cy="190" r="13"/></g></svg>

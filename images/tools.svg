@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="t"><title id="t">A spanner and a chain ring</title>
+<g fill="none" stroke="#12384f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="210" cy="110" r="62"/><circle cx="210" cy="110" r="22"/>
+<path d="M210 48 V72 M210 148 V172 M148 110 H172 M248 110 H272 M166 66 L183 83 M237 137 L254 154 M254 66 L237 83 M183 137 L166 154"/>
+<path d="M30 190 L110 100 M96 66 a24 24 0 1 1 34 34 l-12 -12 l-14 2 l-2 -14 z"/></g></svg>

@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><title>Book a repair | Spoke &amp; Chain</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="bar">
+<a class="logo" href="index.html"><span>Spoke</span>&amp;Chain</a>
+<button class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><ul>
+<li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html" aria-current="page">Book a repair</a></li></ul>
+<button class="icon-btn" id="theme-btn" aria-pressed="false">Dark mode</button></nav></div></header>
+<main id="main"><div class="wrap"><section class="split" style="align-items:start">
+<div><h1>Book a repair</h1>
+<p>Tell us what's wrong and when you can come in. We reply within a day.</p>
+<h2>Opening hours</h2>
+<dl class="hours"><dt>Tuesday to Friday</dt><dd>8:00 to 17:30</dd><dt>Saturday</dt><dd>9:00 to 14:00</dd><dt>Sunday and Monday</dt><dd>Closed</dd></dl></div>
+<form id="booking" novalidate>
+<div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required><p class="error" id="name-err"></p></div>
+<div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required><p class="error" id="email-err"></p></div>
+<div><label for="service">What do you need?</label><select id="service" name="service"><option>Basic tune-up</option><option>Full service</option><option>Puncture repair</option><option>Not sure, need advice</option></select></div>
+<div><label for="msg">Describe the problem</label><textarea id="msg" name="msg" rows="4" required></textarea><p class="error" id="msg-err"></p></div>
+<button class="btn" type="submit">Send request</button>
+<p class="status" id="form-status" role="status" aria-live="polite"></p>
+</form></section></div></main>
+<footer><div class="wrap"><p>Spoke &amp; Chain Cycle Repair. Open Tuesday to Saturday.</p></div></footer><script src="js/main.js"></script></body></html>
